@@ -1,3 +1,24 @@
+## Hi, I'm Jyoti 👋  
+Aspiring Data Analyst with hands-on experience in Excel, SQL, and Python.
+
+### 🔧 Skills
+- Excel (Data Cleaning, Pivot Tables, Dashboards)
+- SQL (Queries, Filtering, Joins)
+- Python (Pandas, Matplotlib)
+- Data Cleaning & Analysis
+
+### 📊 Projects
+- Excel Sales Data Cleaning Project  
+- SQL Practice Queries  
+- Python Data Analysis using Pandas  
+
+### 🌱 Currently Learning
+- Advanced Excel & SQL  
+- Python for Data Analysis  
+
+### 🔗 Connect with me
+- LinkedIn: https://www.linkedin.com/in/jyoti-kumari  
+- Fiverr: https://www.fiverr.com/jyoti_analyst7
 ## Hi there 👋
 
 <!--
